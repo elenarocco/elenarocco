@@ -1,15 +1,14 @@
 ![Antonia Rocco · Desarrolladora full stack](banner.jpg)
 
-### Hola, soy Antonia ✦
+### Hola, soy Antonia
 
-Desarrolladora full stack en Santiago de Chile. Me gusta entender un problema, proponer la solución y construirla completa: del backend a la pantalla, y hasta la nube.
+Soy desarrolladora full stack y vivo en Santiago. Lo que más me gusta de programar es cuando algo que antes era un dolor de cabeza para un equipo pasa a funcionar solo.
 
-- 💼 Desarrollé de punta a punta una plataforma interna de gestión de accesos, con flujos de aprobación, correos automáticos y despliegue en AWS.
-- 🎓 Analista Programadora titulada y egresada de Ingeniería en Informática (Duoc UC).
-- 🌱 Programando desde 2022 y siempre con ganas de aprender algo nuevo.
-- 💿 Mi portafolio: **[elenarocco.github.io](https://elenarocco.github.io)**
+Empecé a programar en 2022, estudiando Analista Programadora, y desde ahí no he parado. En mi último trabajo construí una plataforma interna completa, desde las primeras reuniones con RRHH hasta dejarla funcionando en la nube, y aprendí que escuchar a la gente es tan importante como el código.
 
-#### Herramientas con las que construyo
+Me encantan los desafíos nuevos y aprender cosas distintas. Si quieres ver lo que he hecho, pasa por mi [portafolio](https://elenarocco.github.io).
+
+#### Con lo que trabajo
 
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
@@ -21,6 +20,6 @@ Desarrolladora full stack en Santiago de Chile. Me gusta entender un problema, p
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-#### Conversemos
+#### Hablemos
 
-[LinkedIn](https://www.linkedin.com/in/antoniaroccocastillo) · [Portafolio](https://elenarocco.github.io)
+Me puedes encontrar en [LinkedIn](https://www.linkedin.com/in/antoniaroccocastillo).

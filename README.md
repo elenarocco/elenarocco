@@ -2,7 +2,7 @@
 
 ### Hola, soy Antonia
 
-Soy desarrolladora full stack y vivo en Santiago. Lo que más me gusta de programar es cuando algo que antes era un dolor de cabeza para un equipo pasa a funcionar solo.
+Soy desarrolladora full stack. Lo que más me gusta de programar es cuando algo que antes era un dolor de cabeza para un equipo pasa a funcionar solo.
 
 Empecé a programar en 2022, estudiando Analista Programadora, y desde ahí no he parado. En mi último trabajo construí una plataforma interna completa, desde las primeras reuniones con RRHH hasta dejarla funcionando en la nube, y aprendí que escuchar a la gente es tan importante como el código.
 
